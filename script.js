@@ -10,12 +10,12 @@ const windShow = document.querySelector(".wind");
 const city = document.querySelector(".city");
 
 const weatherMap = {
-    Clear: "img/clear.jpg",
-    Clouds: "img/cloudy.jpg",
-    Rain: "img/rainy.jpg",
-    Snow: "img/snowy.jpg",
-    Thunderstorm: "⛈️",
-    Drizzle: "🌦️",
+    Clear: "clear.jpg",
+    Clouds: "cloudy.jpg",
+    Rain: "rainy.jpg",
+    Snow: "snowy.jpg",
+    Thunderstorm: "",
+    Drizzle: "",
 };
 
 btn.addEventListener("click", async() => {
